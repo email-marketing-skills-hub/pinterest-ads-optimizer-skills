@@ -1,0 +1,24 @@
+{
+  "name": "pinterest-ads-optimizer-skills",
+  "displayName": "Pinterest Ads Optimizer - Automations.app",
+  "version": "1.0.0",
+  "description": "12 read-only Pinterest Ads skills for campaign audits, creative, keywords, Shopping, Performance+, attribution, budget pacing, and testing.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "supportUrl": "https://automations.app/",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "Pinterest Ads",
+    "Pinterest advertising",
+    "Performance+",
+    "Shopping ads",
+    "creative testing",
+    "attribution",
+    "campaign optimization",
+    "Agent Skills"
+  ]
+}
